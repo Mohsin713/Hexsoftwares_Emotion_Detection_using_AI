@@ -35,11 +35,11 @@ deepface
 tf-keras
 
 ## Files in This Project
-emotion_detection.py :	Main Python script for webcam emotion detection
+emotion_detection.py:	Main Python script for webcam emotion detection
 
-requirements.txt :	List of required Python libraries
+requirements.txt:	List of required Python libraries
 
-emotion_dataset.csv :	Sample text-based emotion dataset (optional, not used in this project)
+emotion_dataset.csv:	Sample text-based emotion dataset (optional, not used in this project)
 
 ## Notes
 Ensure good lighting for best results.
